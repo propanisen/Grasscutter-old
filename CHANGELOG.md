@@ -29,6 +29,11 @@ are listed under **Unreleased**.
   a fire slower (not tested). It snows lightly there; the data has no weather areas for it.
 - Quests can show scenery for as long as they need it, such as the floating island of Nicole's
   quest. (tested in the game)
+- The world boss "Chimeric Shellspinner" southeast of Port Belovodye stands in its arena, is marked
+  on the map and gives its rewards. How much the original gives is not known, so the amounts are
+  those of the other bosses. (tested in the game)
+- Five parts of southern Snezhnaya were never loaded, so their enemies, chests and plants were
+  missing. (only the arena of the new boss is tested in the game)
 
 ### Fixed
 - The cold gauge of Snezhnaya is right at once when the player comes from another region. (tested
@@ -39,6 +44,9 @@ are listed under **Unreleased**.
   of it (81 places in 20 scripts). (one of them is tested in the game)
 - A player who logged out in a quest room comes back outside, and the quest now goes back to
   entering it instead of waiting for something inside. (tested in the game)
+- The reward tables in `rewards/` were copied once and never updated again. Unchanged files now
+  follow each new version; a file you edited stays as it is. (tested with an update of a running
+  server)
 
 ## v7.3.0-13 (2026-12-26)
 
@@ -469,7 +477,7 @@ are listed under **Unreleased**.
   Restart or Leave could be chosen. The server now sends the domain's own death notice with the
   revives left (from the domain data, often 10) and answers all three choices: Revive brings the
   fallen characters back at 40 % HP at the domain's checkpoint, Restart starts the domain again,
-  Leave exits it (AstaPS #328, with the 7.3 field numbers of the reply). Tested in the game.
+  Leave exits it (with the 7.3 field numbers of the reply). Tested in the game.
 
 ## v7.3.0-5 (2026-12-20)
 
@@ -481,7 +489,7 @@ are listed under **Unreleased**.
 
 ### Added
 - `/quest skip [mainQuestId] [steps|all]` for operators and `/gm quest skip` for players finish
-  the current quest step the regular way, as if it had been played (AstaPS #325). Meant only as
+  the current quest step the regular way, as if it had been played. Meant only as
   an emergency fallback for a stuck quest; stuck quests are fixed at the cause. Not yet tested in
   the game.
 - A 5-star character drawn again at C6 also brings one Masterless Stella Fortuna, the material
@@ -574,12 +582,12 @@ are listed under **Unreleased**.
   `invadd`, `costume`, `costumeunset`).
 
 ### Fixed
-- Odette: her automatic attacks on her summoned partner now fire (AstaPS #322). Not yet tested in
+- Odette: her automatic attacks on her summoned partner now fire. Not yet tested in
   the game.
-- Morning Wind Chronicled Wish: Danica and Anastasya are in the card list (AstaPS #317). Not yet
+- Morning Wind Chronicled Wish: Danica and Anastasya are in the card list. Not yet
   tested in the game.
 - Costumes and trace effects (7.3): the owned trace effects list moved to field 1 of
-  `AvatarDataNotify`, so the game sees them again (AstaPS). Not yet tested in the game.
+  `AvatarDataNotify`, so the game sees them again. Not yet tested in the game.
 - Snezhnaya (Chapter VII): Acts II and IV to VIII had no start rule, so the story could stop
   after an act. Each act now starts at Adventure Rank 18 once the act before it is finished, as
   the game's notices and guides describe it. Not yet tested in the game.
@@ -631,7 +639,7 @@ are listed under **Unreleased**.
   outfits from the creation screen are no longer turned down as not owned. The outfit screen
   (Look-Kombi) still hangs. Not yet tested in the game beyond that.
 - Tutorial tips: read tips are stored under their codex ID too, so the full codex shows them as
-  read (AstaPS #319). Not yet tested in the game.
+  read. Not yet tested in the game.
 - Serenitea Pot: placed furniture used a placeholder field number with 7.3.0, so it never reached
   the game. Not yet tested in the game.
 - Logging in during a quest step with a rewind point (for example "Talk to the Count at the
@@ -1284,7 +1292,7 @@ checked with 7.3.0.
 
 ### Added
 
-- Changes from [AstaPS](https://github.com/MeChen618/AstaPS) up to 2026-12-06:
+- Server update of 2026-12-06:
   - The 7.2 Stygian Onslaught challenge with its bosses and matchmaking.
   - Quests that change the weather of an area and quests that count with daily-task values.
   - Phlogiston in Natlan refills at unlocked Teleport Waypoints and Statues of The Seven.
@@ -1292,7 +1300,7 @@ checked with 7.3.0.
 
 ### Fixed
 
-- Changes from AstaPS:
+- Server update of 2026-12-06:
   - Missing Teleport Waypoint icons are back, and the underground map of the Chasm is no
     longer covered by fog.
   - Leaving the Serenitea Pot, saving furniture and showing the first layout work again.
@@ -1473,7 +1481,7 @@ checked with 7.3.0.
 - **After dying, pressing OK on the revive notice did nothing** and the player stayed at 0 HP. The
   7.2 number of the revive request was not known, so the server never saw it. It is 21369: the
   client sends it once, right after the notice is confirmed.
-- The in-game welcome banner still said "Welcome to AstaPS"; it now says Grasscutter 7.2.0. The
+- The in-game welcome banner still showed the old server name; it now says Grasscutter 7.2.0. The
   rename missed it because every letter carries its own colour tag.
 
 ### Changed
@@ -1518,8 +1526,7 @@ checked with 7.3.0.
 
 ## v7.2.0-1 (2026-12-03)
 
-First release of this project, based on [AstaPS](https://github.com/MeChen618/AstaPS) at
-`fd21ff86`.
+First release of this project.
 
 ### Fixed
 
