@@ -1,5 +1,13 @@
 # Grasscutter 7.3.0
 
+> [!IMPORTANT]
+> **This repository is no longer updated.** Development continues at
+> [propanisen/Grasscutter](https://github.com/propanisen/Grasscutter). Older releases and the full
+> history stay available here.
+>
+> Thank you for all the stars, downloads and bug reports. If you would like to keep following the
+> project, you are welcome at the new address.
+
 A private server for the anime game with the emergency food (**7.3.0**), made for playing the story.
 
 The focus is **the story**: quests, cutscenes and the world should work from the prologue on, and
