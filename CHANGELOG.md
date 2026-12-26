@@ -36,6 +36,11 @@ are listed under **Unreleased**.
   missing. (only the arena of the new boss is tested in the game)
 
 ### Fixed
+- Withering Zones in Sumeru can be cleared: the branches no longer vanish by themselves, the
+  guardians appear once all three are gone, and destroying the Withering Tumor opens the chest.
+  (guardians, tumor and chest tested in the game; hitting a branch not yet)
+- Objects that change their own state when hit, or tell the script of their area that something
+  happened to them, were not heard by the server. (the second one is tested with a Withering Zone)
 - The cold gauge of Snezhnaya is right at once when the player comes from another region. (tested
   in the game)
 - `/spawn` refused in the open world, because its limit counted everything the world had loaded. It
@@ -44,6 +49,12 @@ are listed under **Unreleased**.
   of it (81 places in 20 scripts). (one of them is tested in the game)
 - A player who logged out in a quest room comes back outside, and the quest now goes back to
   entering it instead of waiting for something inside. (tested in the game)
+- The Temple of the Lion could not be finished: its second challenge, "Number of times Frozen cannot
+  exceed 5 time(s)", was unknown to the server and never began, so there was no reward and no way out.
+  The same goes for three places in the open world. (tested in the Temple of the Lion)
+- One-time domains, such as Eagle's Gate and the Temple of the Lion, give the reward for their first
+  completion. Domains completed earlier are paid out at the next login. (tested in the Temple of the
+  Lion)
 - The reward tables in `rewards/` were copied once and never updated again. Unchanged files now
   follow each new version; a file you edited stays as it is. (tested with an update of a running
   server)
