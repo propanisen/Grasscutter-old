@@ -13,10 +13,9 @@ are listed under **Unreleased**.
 - "Witch's Revelation" opens after "Revelations by Chance" (tested in the game). The seven
   character quests in it start once the character is level 70. (Diona's and Qiqi's are played to
   their end in the game, the other five are not tested)
-- "Witch's Homework" opens with "Unexpected Commission". Ten of its twelve character quests can
-  start: those of Venti, Mona, Albedo, Fischl, Razor, Sucrose and Klee, and three more. The other
-  two take place in areas the resource pack has no data for, and are not offered. (Mona's is played
-  to its end, the others are not tested)
+- "Witch's Homework" opens with "Unexpected Commission". Eleven of its twelve character quests can
+  start. Only Varka's is not offered: no data says where its training dummies stand. (Mona's and
+  Nicole's are played to their end, the others are not tested)
 - Gadgets move along the numbered points the scripts give them, such as the Electroseelies of
   Inazuma and the beam emitters of the Sumeru desert. Before, they stayed where they were or
   disappeared. (an Electroseelie is followed to its chest in the game, the emitters are not tested)
@@ -26,6 +25,20 @@ are listed under **Unreleased**.
   requests from level 2 on. (tested in Mondstadt; the other cities use the same code) What a city
   opens at level 2 opens too. (not tested in the game yet) Bounties and exploration are still
   missing.
+- Being wet makes the cold of Snezhnaya 20 % faster (tested in the game), swimming much faster and
+  a fire slower (not tested). It snows lightly there; the data has no weather areas for it.
+- Quests can show scenery for as long as they need it, such as the floating island of Nicole's
+  quest. (tested in the game)
+
+### Fixed
+- The cold gauge of Snezhnaya is right at once when the player comes from another region. (tested
+  in the game)
+- `/spawn` refused in the open world, because its limit counted everything the world had loaded. It
+  only counts spawned entities now. (tested in the game)
+- Scripts that wait for one certain gadget to change, such as one chest to be opened, never heard
+  of it (81 places in 20 scripts). (one of them is tested in the game)
+- A player who logged out in a quest room comes back outside, and the quest now goes back to
+  entering it instead of waiting for something inside. (tested in the game)
 
 ## v7.3.0-13 (2026-12-26)
 
