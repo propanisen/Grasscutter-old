@@ -22,6 +22,10 @@ are listed under **Unreleased**.
   disappeared. (an Electroseelie is followed to its chest in the game, the emitters are not tested)
 - Places and quests can turn the camera to what matters, such as a door that opens or a chest that
   appears. (tested in the game at one place)
+- City reputation: points for finished quests, levels and their rewards, and the residents' weekly
+  requests from level 2 on. (tested in Mondstadt; the other cities use the same code) What a city
+  opens at level 2 opens too. (not tested in the game yet) Bounties and exploration are still
+  missing.
 
 ## v7.3.0-13 (2026-12-26)
 
